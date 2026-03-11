@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="46674abe-e788-427b-b627-48fc1184e411" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/java_programs/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/java_programs/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java_programs/src/ConsumerExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/java_programs/src/ConsumerExample.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled" beforeDir="false" afterPath="$PROJECT_DIR$/untitled" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/src/main/java/org/example/BubbleSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/src/main/java/org/example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/src/main/java/org/example/RandomNumberGenerator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/src/main/java/org/example/squareOfDigit.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/src/test/java/org/example/BubbleSortTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/src/test/java/org/example/RandomNumberGeneratorTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/First-Maven-Project/src/test/java/org/example/SquareOfDigitTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/src/main/java/com/gal/EntityManagerFactoryProvider.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/src/main/java/com/gal/model/Item.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/src/main/java/com/gal/model/Supplier.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/src/main/java/com/gal/model/Supply.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/src/main/resources/META-INF/persistence.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateAssessment/untitled/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/src/main/java/org/example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/src/main/java/org/example/model/Trainer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/HibernateBasic/HibernateBasic/src/main/resources/META-INF/persistence.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/java/.idea/workspace.xml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3996jVHVHwLwCR1h7Dq7QXu5ExB" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ATM_Machine.executor": "Run",
+    "Application.ConsoleSnakeGame.executor": "Run",
+    "Application.ConsumerExample.executor": "Run",
+    "Application.Day1.executor": "Run",
+    "Application.Day1b.executor": "Run",
+    "Application.Day2a.executor": "Run",
+    "Application.Day3b.executor": "Run",
+    "Application.EmployeeSort.executor": "Run",
+    "Application.FunctionExample.executor": "Run",
+    "Application.HospitalManagement.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.PredicateExample.executor": "Run",
+    "Application.Read5IntegerException.executor": "Run",
+    "Application.ShoppingCart.executor": "Run",
+    "Application.SnakeGame.executor": "Run",
+    "Application.StackUsingLinkedListMain (1).executor": "Run",
+    "Application.StackUsingLinkedListMain.executor": "Run",
+    "Application.StudentInfo.executor": "Run",
+    "Application.StudentSerializable.executor": "Run",
+    "Application.squareOfDigit.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/pawan/OneDrive/Desktop/Capgemini Training",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/pawan/OneDrive/Desktop/Capgemini Training/untitled/src/Main.java",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\pawan\OneDrive\Desktop\Capgemini Training\untitled" />
+      <recent name="C:\Users\pawan\OneDrive\Desktop\Capgemini Training\untitled\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.PredicateExample">
+    <configuration name="ConsumerExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ConsumerExample" />
+      <module name="untitled" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EmployeeSort" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="EmployeeSort" />
+      <module name="untitled" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FunctionExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="FunctionExample" />
+      <module name="untitled" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PredicateExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PredicateExample" />
+      <module name="untitled" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Read5IntegerException" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Read5IntegerException" />
+      <module name="untitled" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.PredicateExample" />
+        <item itemvalue="Application.FunctionExample" />
+        <item itemvalue="Application.ConsumerExample" />
+        <item itemvalue="Application.EmployeeSort" />
+        <item itemvalue="Application.Read5IntegerException" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="46674abe-e788-427b-b627-48fc1184e411" name="Changes" comment="" />
+      <created>1770096077309</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770096077309</updated>
+      <workItem from="1770096081547" duration="7483000" />
+      <workItem from="1770181478231" duration="1991000" />
+      <workItem from="1770185638083" duration="3257000" />
+      <workItem from="1770194625754" duration="2450000" />
+      <workItem from="1770268515747" duration="6179000" />
+      <workItem from="1770283838864" duration="2000000" />
+      <workItem from="1770355149976" duration="3514000" />
+      <workItem from="1770368100408" duration="1620000" />
+      <workItem from="1770614774625" duration="3634000" />
+      <workItem from="1770702011019" duration="3238000" />
+      <workItem from="1771560345360" duration="10000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
