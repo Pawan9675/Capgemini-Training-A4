@@ -1,6 +1,7 @@
-
 package com.example.todoapispring;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,17 +13,24 @@ import java.util.List;
 @RequestMapping("/api/v1/todos")
 public class TodoController {
 
+//    @Autowired
+    private TodoService todoService;
+
     private static List<Todo> todoList;
 
-    public TodoController() {
+    public TodoController(@Qualifier("fakeTodoService") TodoService todoService) {
+        this.todoService = todoService;
         todoList = new ArrayList<>();
         todoList.add(new Todo(1, false, "delectus aut autem", 1));
         todoList.add(new Todo(2, false, "quis ut nam facilis et officia qui", 1));
+//        this.faketodoService = new FakeTodoService();
     }
 
     @GetMapping()
-    public ResponseEntity<List<Todo>> getTodos() {
+    public ResponseEntity<List<Todo>> getTodos(@RequestParam(required = false, defaultValue = "true") Boolean isCompleted) {
+        System.out.println("Incoming query params: " + isCompleted + " " + this.todoService.doSomething());
         return ResponseEntity.status(HttpStatus.OK).body(todoList);
+        // OR: return ResponseEntity.ok(todoList);
     }
 
 
@@ -62,7 +70,6 @@ public class TodoController {
     public ResponseEntity<?> updateTodo(
             @PathVariable Long todoId,
             @RequestBody Todo updatedFields) {
-        System.out.println("received todo :" + updatedFields);
 
         for (Todo existingTodo : todoList) {
             if (existingTodo.getId().equals(todoId.intValue())) {

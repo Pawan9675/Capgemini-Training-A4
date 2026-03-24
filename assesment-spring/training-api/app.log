@@ -1,0 +1,51 @@
+2026-03-17T11:31:38.694+05:30  INFO 29364 --- [training-api] [restartedMain] c.e.trainingapi.TrainingApiApplication   : Starting TrainingApiApplication using Java 25.0.1 with PID 29364 (C:\Users\pawan\OneDrive\Desktop\Capgemini Training\assesment-spring\training-api\target\classes started by Pawan in C:\Users\pawan\OneDrive\Desktop\Capgemini Training\assesment-spring\training-api)
+2026-03-17T11:31:38.696+05:30 DEBUG 29364 --- [training-api] [restartedMain] c.e.trainingapi.TrainingApiApplication   : Running with Spring Boot v4.0.3, Spring v7.0.5
+2026-03-17T11:31:38.697+05:30  INFO 29364 --- [training-api] [restartedMain] c.e.trainingapi.TrainingApiApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-03-17T11:31:38.739+05:30  INFO 29364 --- [training-api] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-17T11:31:38.739+05:30  INFO 29364 --- [training-api] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-17T11:31:39.226+05:30  INFO 29364 --- [training-api] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-17T11:31:39.278+05:30  INFO 29364 --- [training-api] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 1 JPA repository interface.
+2026-03-17T11:31:39.635+05:30  INFO 29364 --- [training-api] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-17T11:31:39.646+05:30  INFO 29364 --- [training-api] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-17T11:31:39.646+05:30  INFO 29364 --- [training-api] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-17T11:31:39.677+05:30  INFO 29364 --- [training-api] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 937 ms
+2026-03-17T11:31:39.813+05:30  INFO 29364 --- [training-api] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-17T11:31:39.866+05:30  INFO 29364 --- [training-api] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-17T11:31:40.257+05:30  INFO 29364 --- [training-api] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-17T11:31:40.284+05:30  INFO 29364 --- [training-api] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-17T11:31:40.745+05:30  INFO 29364 --- [training-api] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@21b6d9b9
+2026-03-17T11:31:40.748+05:30  INFO 29364 --- [training-api] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-17T11:31:40.856+05:30  INFO 29364 --- [training-api] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/trainingdb]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: trainingdb/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-17T11:31:41.561+05:30  INFO 29364 --- [training-api] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-17T11:31:41.659+05:30  INFO 29364 --- [training-api] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-17T11:31:41.725+05:30  INFO 29364 --- [training-api] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-17T11:31:41.876+05:30  WARN 29364 --- [training-api] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-17T11:31:42.109+05:30  INFO 29364 --- [training-api] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-03-17T11:31:42.113+05:30  INFO 29364 --- [training-api] [restartedMain] c.e.trainingapi.TrainingApiApplication   : Started TrainingApiApplication in 3.81 seconds (process running for 4.342)
+2026-03-17T11:31:53.889+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-17T11:31:53.889+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-17T11:31:53.891+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-17T11:32:53.160+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-3] c.e.t.controller.TrainingController      : Fetching all current and upcoming trainings
+2026-03-17T11:32:53.161+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-3] c.e.trainingapi.service.TrainingService  : Getting current and upcoming trainings
+2026-03-17T11:32:53.402+05:30 DEBUG 29364 --- [training-api] [http-nio-8080-exec-3] c.e.trainingapi.service.TrainingService  : Filtered trainings count: 4
+2026-03-17T11:32:53.408+05:30 DEBUG 29364 --- [training-api] [http-nio-8080-exec-3] c.e.t.controller.TrainingController      : Number of trainings fetched: 4
+2026-03-17T11:33:01.827+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-7] c.e.t.controller.TrainingController      : Searching trainings with keyword: spring
+2026-03-17T11:33:01.827+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-7] c.e.trainingapi.service.TrainingService  : Searching trainings with topic: spring
+2026-03-17T11:33:11.809+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-9] c.e.t.controller.TrainingController      : Fetching upcoming trainings for keyword: spring
+2026-03-17T11:33:11.809+05:30  INFO 29364 --- [training-api] [http-nio-8080-exec-9] c.e.trainingapi.service.TrainingService  : Searching upcoming trainings with topic: spring
+2026-03-17T11:34:41.685+05:30  INFO 29364 --- [training-api] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-17T11:34:41.689+05:30  INFO 29364 --- [training-api] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-17T11:34:41.692+05:30  INFO 29364 --- [training-api] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-17T11:34:41.694+05:30  INFO 29364 --- [training-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-17T11:34:41.701+05:30  INFO 29364 --- [training-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
